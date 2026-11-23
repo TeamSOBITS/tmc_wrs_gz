@@ -79,10 +79,7 @@
     $ colcon build --symlink-install
     $ source ~/colcon_ws/install/setup.sh
     ```
-4. 環境変数のGZ_SIM_RESOURCE_PATHをパスに追加します．
-     ```sh
-    $ echo "export GZ_SIM_RESOURCE_PATH=${GZ_SIM_RESOURCE_PATH}:~/colcon_ws/install/tmc_wrs_gz_worlds/share/tmc_wrs_gz_worlds/models" >> ~/.bashrc
-    ```
+4. `source install/setup.bash`で本パッケージの`models/`が`GZ_SIM_RESOURCE_PATH`に追加されます（環境フック）．`~/.bashrc`への追記は不要です．
 
 <!-- 実行・操作方法 -->
 ## 実行方法
